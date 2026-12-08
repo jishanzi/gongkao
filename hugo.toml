@@ -1,4 +1,4 @@
-baseURL = ''
+baseURL = 'https://jishanzi.github.io/gongkao/'
 locale = 'zh-CN'
 title = '首页'
 
